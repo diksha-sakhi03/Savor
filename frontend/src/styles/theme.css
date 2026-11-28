@@ -1,0 +1,41 @@
+﻿:root {
+  color-scheme: light dark;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --font-body: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --color-page: #f5f5f1;
+  --color-surface: #ffffff;
+  --color-surface-soft: #f4f5ef;
+  --color-text: #222620;
+  --color-muted: #777e74;
+  --color-line: #e6e8e1;
+  --color-accent: #355c48;
+  --color-accent-hover: #294a39;
+  --color-accent-soft: #e8eee8;
+  --color-panel: #dce8dc;
+  --color-panel-text: #263d2f;
+  --color-field: #fff;
+  --shadow-card: 0 24px 70px rgb(34 38 32 / 8%);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-page: #151815;
+    --color-surface: #1d211d;
+    --color-surface-soft: #272d27;
+    --color-text: #edf0e9;
+    --color-muted: #a3aa9f;
+    --color-line: #353c35;
+    --color-accent: #a5c5aa;
+    --color-accent-hover: #bed7c1;
+    --color-accent-soft: #2c392e;
+    --color-panel: #27372b;
+    --color-panel-text: #edf3e8;
+    --color-field: #202520;
+    --shadow-card: 0 24px 70px rgb(0 0 0 / 25%);
+  }
+}
