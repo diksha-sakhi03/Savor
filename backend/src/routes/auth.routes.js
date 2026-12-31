@@ -21,4 +21,6 @@ router.get("/foodpartner/logout",authController.logoutFoodPartner);
 
 
 
+
+
 module.exports= router;

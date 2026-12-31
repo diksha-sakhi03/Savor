@@ -20,9 +20,11 @@ const UserLoginPage = () => {
       email:email,
       password:password
 
+    },{
+      withCredentials: true 
     });
     console.log(response.data);
-    navigate("/");
+    navigate("/food-reels-page");
   }catch(err){
     console.log(err.message);
 

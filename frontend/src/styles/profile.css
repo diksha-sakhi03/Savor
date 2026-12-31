@@ -1,0 +1,64 @@
+@import './theme.css';
+
+.partner-profile-page { min-height: 100vh; background: #f5f3ec; color: #252a24; }
+.profile-site-header { position: sticky; z-index: 2; top: 0; display: flex; justify-content: space-between; align-items: center; height: 70px; padding: 0 clamp(20px, 5vw, 68px); border-bottom: 1px solid rgb(37 42 36 / 8%); background: rgb(245 243 236 / 94%); backdrop-filter: blur(12px); }
+.profile-brand { display: inline-flex; align-items: center; gap: 9px; color: #252a24; text-decoration: none; font-size: 18px; font-weight: 720; letter-spacing: -.6px; }
+.profile-brand-mark { display: grid; place-items: center; width: 31px; height: 31px; border-radius: 10px; background: #355c48; color: #fff; font: italic 700 24px/1 Georgia, serif; }
+.profile-header-label { color: #697366; font-size: 9px; font-weight: 750; letter-spacing: 1.8px; }
+.profile-menu-button { width: 36px; height: 36px; border: 1px solid #dedfd6; border-radius: 50%; background: transparent; color: #526151; font-size: 12px; letter-spacing: 1px; }
+.partner-profile { width: min(100% - 40px, 760px); margin: 0 auto; padding: 44px 0 28px; }
+.partner-profile-card { overflow: hidden; padding: clamp(20px, 4vw, 31px); border-radius: 15px; background: #e9dfce; color: #263d2f; box-shadow: 0 18px 45px rgb(70 60 43 / 10%); }
+.partner-profile-main { display: flex; align-items: center; gap: 15px; }
+.partner-profile-avatar { display: grid; place-items: center; flex: 0 0 auto; width: clamp(68px, 12vw, 91px); aspect-ratio: 1; border: 1px solid rgb(38 61 47 / 18%); border-radius: 50%; background: #355c48; color: #fff; font: 500 37px Georgia, serif; }
+.partner-profile-details { min-width: 0; }
+.partner-profile-details h1 { margin: 0 0 7px; font: 500 clamp(20px, 3vw, 28px)/1 Georgia, 'Times New Roman', serif; letter-spacing: -.4px; }
+.partner-profile-details p { display: flex; align-items: center; gap: 5px; margin: 0; color: rgb(38 61 47 / 72%); font-size: 11px; }
+.partner-profile-details p span { font-size: 16px; }
+.partner-profile-badge { display: grid; place-items: center; width: 20px; height: 20px; margin-left: auto; border-radius: 50%; background: #355c48; color: #fff; font-size: 12px; font-weight: 800; }
+.partner-profile-stats { display: grid; grid-template-columns: 1fr 1px 1fr; align-items: center; gap: 18px; margin-top: 25px; padding: 18px 0; border-top: 1px solid rgb(38 61 47 / 20%); border-bottom: 1px solid rgb(38 61 47 / 20%); }
+.partner-profile-stats div { display: grid; justify-items: center; gap: 7px; }
+.partner-profile-stats div span { color: rgb(38 61 47 / 72%); font-size: 10px; text-transform: uppercase; letter-spacing: .8px; }
+.partner-profile-stats strong { font: 500 22px/1 Georgia, 'Times New Roman', serif; }
+.profile-stats-divider { width: 1px; height: 32px; background: rgb(38 61 47 / 20%); }
+.partner-profile-footer { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding-top: 15px; color: rgb(38 61 47 / 70%); font-size: 10px; }
+.profile-open-label { display: inline-flex; align-items: center; gap: 6px; color: #355c48; font-size: 8px; font-weight: 750; letter-spacing: 1px; white-space: nowrap; }
+.profile-open-label i, .partner-food-item-type i { width: 6px; height: 6px; border-radius: 50%; background: #a9c99a; }
+.profile-grid-heading { display: flex; justify-content: space-between; align-items: end; margin: 36px 0 15px; }
+.profile-grid-overline { color: #82877b; font-size: 8px; font-weight: 750; letter-spacing: 1.5px; }
+.profile-grid-heading h2 { margin: 6px 0 0; font: 500 25px/1 Georgia, 'Times New Roman', serif; letter-spacing: -.5px; }
+.profile-post-count { padding-bottom: 2px; color: #818679; font-size: 8px; font-weight: 700; letter-spacing: 1px; }
+.partner-food-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 7px; }
+.partner-food-item { position: relative; aspect-ratio: 1 / 1.08; overflow: hidden; background: #174365; color: white; }
+.partner-food-item img { width: 100%; height: 100%; object-fit: cover; transition: transform .35s ease; }
+.partner-food-item:hover img { transform: scale(1.05); }
+.partner-food-item-shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgb(15 28 25 / 8%) 35%, rgb(15 28 25 / 68%) 100%); }
+.partner-food-video-icon { position: absolute; top: 10px; right: 10px; display: grid; place-items: center; width: 23px; height: 23px; border: 1px solid rgb(255 255 255 / 60%); border-radius: 50%; background: rgb(0 0 0 / 22%); font-size: 8px; }
+.partner-food-item-label { position: absolute; right: 9px; bottom: 25px; left: 9px; overflow: hidden; font: 500 clamp(10px, 1.7vw, 15px)/1.1 Georgia, 'Times New Roman', serif; text-overflow: ellipsis; white-space: nowrap; }
+.partner-food-item-type { position: absolute; bottom: 9px; left: 9px; display: inline-flex; align-items: center; gap: 5px; color: rgb(255 255 255 / 84%); font-size: 7px; font-weight: 700; letter-spacing: 1px; }
+.partner-food-item-type i { width: 5px; height: 5px; }
+.profile-page-footer { display: flex; align-items: center; justify-content: center; gap: 8px; padding: 24px 0 0; color: #85897d; font-size: 8px; font-weight: 700; letter-spacing: 1.3px; }
+.profile-page-footer span { color: #9a7453; font-size: 12px; }
+@media (max-width: 520px) {
+  .profile-site-header { height: 58px; padding: 0 17px; }
+  .profile-header-label { font-size: 8px; letter-spacing: 1px; }
+  .profile-menu-button { width: 32px; height: 32px; }
+  .partner-profile { width: min(100% - 28px, 420px); padding-top: 22px; }
+  .partner-profile-card { padding: 19px 17px 15px; border-radius: 11px; }
+  .partner-profile-main { gap: 12px; }
+  .partner-profile-avatar { width: 66px; }
+  .partner-profile-details h1 { font-size: 21px; }
+  .partner-profile-details p { font-size: 9px; }
+  .partner-profile-stats { gap: 10px; margin-top: 19px; padding: 15px 0; }
+  .partner-profile-stats div span { font-size: 8px; letter-spacing: .5px; }
+  .partner-profile-stats strong { font-size: 20px; }
+  .partner-profile-footer { font-size: 8px; }
+  .profile-grid-heading { margin-top: 27px; }
+  .partner-food-grid { gap: 3px; }
+  .partner-food-item { aspect-ratio: 1 / 1.12; }
+  .partner-food-item-label { right: 6px; bottom: 21px; left: 6px; font-size: 10px; }
+  .partner-food-item-type { bottom: 7px; left: 6px; font-size: 6px; }
+}
+
+
+
+.partner-food-item video { display: block; width: 100%; height: 100%; object-fit: cover; }

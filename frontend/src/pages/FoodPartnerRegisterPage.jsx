@@ -23,11 +23,12 @@ const FoodPartnerRegisterPage = () => {
       withCredentials:true
     });
     console.log(response.data);
-    navigate("/");
+    navigate("/create-food");
 
 
     }catch(err){
-      console.log(err.message);
+      console.log("Status:", err.response?.status);
+      console.log("Backend error:", err.response?.data);
     }
     
   }

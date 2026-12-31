@@ -33,7 +33,7 @@ const UserRegisterPage = ()=>{
     withCredentials: true 
   });
   console.log(response.data);
-  navigate("/");
+  navigate("/food-reels-page");
 
   setUsername("");
   setEmail("");

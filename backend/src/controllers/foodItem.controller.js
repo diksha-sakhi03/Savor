@@ -16,11 +16,14 @@ async function createFood(req,res){
     // console.log(req.body); 
     // console.log(req.file);
 
+    if(!req.file){
+        return res.status(400).json({ message: "A video file is required" });
+    }
     const fileUploadResult= await storageService.uploadFile(req.file.buffer, uuid());
     console.log(fileUploadResult);
     if(!fileUploadResult){
-        res.status(400).json({
-            message:" not able to store video file in imagekit"
+        return res.status(400).json({
+            message:"not able to store video file in imagekit"
         });
     }
 
@@ -37,20 +40,26 @@ async function createFood(req,res){
         message: "food item created",
         item:newFoodItem
     });
-
-
-      
-    res.send("food item created")
 }
 
 async function getFoodReels(req,res){
-    const fooditems= await foodItem.find({});
+    try{
+        const fooditems= await foodItem.find({});
     res.status(200).json({
         message: "food items fetched successfully",
         fooditems
     })
 
+    }catch(err){
+        return res.status(400).json({
+            message: err.message       })
+
+    }
+    
+
 }
+
+
 
 module.exports={
     createFood,

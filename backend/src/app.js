@@ -4,6 +4,7 @@ const app=express();
 const cookieParser= require("cookie-parser");
 const authRoutes= require("./routes/auth.routes.js");
 const foodItemRoutes= require("./routes/foodItem.routes.js")
+const foodPartner_routes= require("./routes/foodPartner_routes.js")
 const cors= require("cors");
 
 
@@ -17,6 +18,7 @@ app.use(cors({
 
 app.use('/api/auth',authRoutes);
 app.use('/api/foodItem',foodItemRoutes);
+app.use('/api/view_profile',foodPartner_routes);
 
 
 app.get("/",(req,res)=>{

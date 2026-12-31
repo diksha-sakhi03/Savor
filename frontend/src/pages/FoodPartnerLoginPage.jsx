@@ -21,7 +21,7 @@ const FoodPartnerLoginPage = () => {
         withCredentials:true
       });
       console.log(response.data);
-      navigate("/")
+      navigate("/create-food")
 
     }catch(err){
       console.log(err.response?.data);
